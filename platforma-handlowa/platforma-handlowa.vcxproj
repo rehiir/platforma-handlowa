@@ -139,10 +139,12 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="Aukcja.h" />
     <ClInclude Include="Oferta.h" />
     <ClInclude Include="SprzedazBezposrednia.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="Aukcja.cpp" />
     <ClCompile Include="Oferta.cpp" />
     <ClCompile Include="SprzedazBezposrednia.cpp" />
   </ItemGroup>

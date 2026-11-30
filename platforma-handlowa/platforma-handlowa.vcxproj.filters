@@ -21,12 +21,18 @@
     <ClInclude Include="SprzedazBezposrednia.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Aukcja.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Oferta.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="SprzedazBezposrednia.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Aukcja.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
