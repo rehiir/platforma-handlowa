@@ -1,5 +1,4 @@
 #pragma once
-#include <iostream>
 #include "Uzytkownik.h"
 #include <string>
 using namespace std;
