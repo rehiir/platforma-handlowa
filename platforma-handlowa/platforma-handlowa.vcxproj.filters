@@ -27,6 +27,9 @@
     <ClInclude Include="Koszyk.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Zamowienie.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Oferta.cpp">
@@ -39,6 +42,9 @@
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="Koszyk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Zamowienie.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
