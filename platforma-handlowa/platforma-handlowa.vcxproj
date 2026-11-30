@@ -140,9 +140,11 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="Oferta.h" />
+    <ClInclude Include="SprzedazBezposrednia.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Oferta.cpp" />
+    <ClCompile Include="SprzedazBezposrednia.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
