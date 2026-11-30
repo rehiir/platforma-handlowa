@@ -143,6 +143,7 @@
     <ClInclude Include="Koszyk.h" />
     <ClInclude Include="Oferta.h" />
     <ClInclude Include="SprzedazBezposrednia.h" />
+    <ClInclude Include="Transakcja.h" />
     <ClInclude Include="Zamowienie.h" />
   </ItemGroup>
   <ItemGroup>
@@ -150,6 +151,7 @@
     <ClCompile Include="Koszyk.cpp" />
     <ClCompile Include="Oferta.cpp" />
     <ClCompile Include="SprzedazBezposrednia.cpp" />
+    <ClCompile Include="Transakcja.cpp" />
     <ClCompile Include="Zamowienie.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
