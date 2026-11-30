@@ -142,6 +142,7 @@
     <ClInclude Include="Aukcja.h" />
     <ClInclude Include="Koszyk.h" />
     <ClInclude Include="Oferta.h" />
+    <ClInclude Include="Produkt.h" />
     <ClInclude Include="SprzedazBezposrednia.h" />
     <ClInclude Include="Transakcja.h" />
     <ClInclude Include="Zamowienie.h" />
@@ -150,6 +151,7 @@
     <ClCompile Include="Aukcja.cpp" />
     <ClCompile Include="Koszyk.cpp" />
     <ClCompile Include="Oferta.cpp" />
+    <ClCompile Include="Produkt.cpp" />
     <ClCompile Include="SprzedazBezposrednia.cpp" />
     <ClCompile Include="Transakcja.cpp" />
     <ClCompile Include="Zamowienie.cpp" />

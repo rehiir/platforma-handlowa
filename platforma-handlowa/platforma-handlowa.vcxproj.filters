@@ -33,6 +33,9 @@
     <ClInclude Include="Transakcja.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClInclude Include="Produkt.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Oferta.cpp">
@@ -52,6 +55,9 @@
     </ClCompile>
     <ClCompile Include="Transakcja.cpp">
       <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Produkt.cpp">
+      <Filter>Header Files</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
