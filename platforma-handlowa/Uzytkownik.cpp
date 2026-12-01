@@ -8,7 +8,7 @@ string Uzytkownik::pobierzDaneProfilu()
 
 }
 
-bool Uzytkownik::aktualizujProfil()
+bool Uzytkownik::aktualizujProfil(string imie, string nazwisko)
 {
 
 }

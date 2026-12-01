@@ -8,12 +8,12 @@ string Kupujacy::pobierzAdresDostawy()
 
 }
 
-void Kupujacy::zmienAdresDostawy()
+void Kupujacy::zmienAdresDostawy(string nowyAdres)
 {
 
 }
 
-void Kupujacy::odbierzPowiadomienie()
+void Kupujacy::odbierzPowiadomienie(string komunikat)
 {
 
 }

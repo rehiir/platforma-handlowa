@@ -1,7 +1,5 @@
 #pragma once
-#include <string>
 #include <ctime>
-using namespace std;
 
 class Wiadomosc
 {
@@ -10,14 +8,14 @@ private:
 	int nadawcaId;
 	int odbiorcaId;
 	int ofertaId;
-	string temat;
-	string tresc;
+	std::string temat;
+	std::string tresc;
 	time dataWyslania;
 	bool czyOdczytana = false;
 public:
-	bool wyslijPytanieDoSprzedawcy();
-	bool odpowiedzKupujacemu();
-	void wyslijPowiadomienieSystemowe();
-	string pobierzHistorieRozmowy();
+	bool wyslijPytanieDoSprzedawcy(int kupujacyId, int ofertaId, string tresc);
+	bool odpowiedzKupujacemu(int sprzedawcaId, int wiadomoscId, string odpowiedz);
+	void wyslijPowiadomienieSystemowe(int odbiorcaId, string komunikat);
+	std::string pobierzHistorieRozmowy(int ofertaId);
 	void oznaczJakoOdczytana();
 };

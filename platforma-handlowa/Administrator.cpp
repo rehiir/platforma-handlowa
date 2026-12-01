@@ -8,7 +8,7 @@ void Administrator::otworzPanelWeryfikacji()
 
 }
 
-bool Administrator::zablokujKonto()
+bool Administrator::zablokujKonto(int kontoId, string powod)
 {
 
 }

@@ -1,18 +1,16 @@
 #pragma once
-#include "Uzytkownik.h"
-#include <string>
-using namespace std;
+#include "Uzytkownik.h" 
 
 class Kupujacy : protected Uzytkownik
 {
 private:
-	string adresDostawy;
-	string kodPocztowy;
-	string miasto;
+	std::string adresDostawy;
+	std::string kodPocztowy;
+	std::string miasto;
 	int liczbaKupionychPrzedmiotow = 0;
 public:
-	string pobierzAdresDostawy();
-	void zmienAdresDostawy();
-	void odbierzPowiadomienie();
+	std::string pobierzAdresDostawy();
+	void zmienAdresDostawy(string nowyAdres);
+	void odbierzPowiadomienie(string komunikat);
 	Uzytkownik* Kupujacy;
 };

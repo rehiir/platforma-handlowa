@@ -1,23 +1,22 @@
 #pragma once
-#include <string>
 #include <ctime>
-using namespace std;
 
 class Konto
 {
 private:
 	int id;
-	string login;
-	string hasloHash;
+	std::string login;
+	std::string hasloHash;
 	bool prywatnosc = true;
 	bool czyAktywne = false;
-	time dataUwtorzenia;
+	time dataUtworzenia;
+	std::string token;
 public:
 	void wyswietlFormularzRejestracji();
-	bool walidujDane();
+	bool walidujDane(string email, string haslo);
 	bool zapiszKontoWBazie();
-	void wyslijEmailAktywacyjny();
-	bool aktywujKonto();
-	bool zaloguj();
+	void wyslijEmailAktywacyjny(string email);
+	bool aktywujKonto(string token);
+	bool zaloguj(string login, string haslo);
 	void wyloguj();
 };

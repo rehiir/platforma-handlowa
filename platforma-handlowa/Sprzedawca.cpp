@@ -13,7 +13,7 @@ float Sprzedawca::obliczSredniaOcene()
 
 }
 
-void Sprzedawca::odbierzPowiadomienieSprzedazy()
+void Sprzedawca::odbierzPowiadomienieSprzedazy(string komunikat)
 {
 
 }

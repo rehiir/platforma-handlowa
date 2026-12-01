@@ -8,7 +8,7 @@ void Konto::wyswietlFormularzRejestracji()
 
 }
 
-bool Konto::walidujDane()
+bool Konto::walidujDane(string email, string haslo)
 {
 
 }
@@ -18,17 +18,17 @@ bool Konto::zapiszKontoWBazie()
 
 }
 
-void Konto::wyslijEmailAktywacyjny()
+void Konto::wyslijEmailAktywacyjny(string email)
 {
 
 }
 
-bool Konto::aktywujKonto()
+bool Konto::aktywujKonto(string token)
 {
 
 }
 
-bool Konto::zaloguj()
+bool Konto::zaloguj(string login, string haslo)
 {
 
 }
