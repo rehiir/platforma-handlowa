@@ -1,19 +1,35 @@
 #include "Sprzedawca.h"
-#include <iostream>
 
-using namespace std;
-
-string Sprzedawca::pobierzKontoBankowe()
+Sprzedawca::Sprzedawca()
+    : Uzytkownik(), numerKontaBankowego(""), nazwaWyswietlanaSklepu(""),
+    sredniaOcena(5.0f), liczbaWystawionychOfert(0) 
 {
-
 }
 
-float Sprzedawca::obliczSredniaOcene()
+Sprzedawca::Sprzedawca(int id, const std::string& imie, const std::string& nazwisko,
+    const std::string& nazwaUzytkownika, const std::string& email,
+    const std::string& numerTelefonu, const std::string& numerKontaBankowego,
+    const std::string& nazwaWyswietlanaSklepu, float sredniaOcena,
+    int liczbaWystawionychOfert)
+    : Uzytkownik(id, imie, nazwisko, nazwaUzytkownika, email, numerTelefonu),
+    numerKontaBankowego(numerKontaBankowego),
+    nazwaWyswietlanaSklepu(nazwaWyswietlanaSklepu),
+    sredniaOcena(sredniaOcena),
+    liczbaWystawionychOfert(liczbaWystawionychOfert) 
 {
-
 }
 
-void Sprzedawca::odbierzPowiadomienieSprzedazy(string komunikat)
+std::string Sprzedawca::pobierzKontoBankowe() 
 {
+    return numerKontaBankowego;
+}
 
+float Sprzedawca::obliczSredniaOcene() 
+{
+    return sredniaOcena;
+}
+
+void Sprzedawca::odbierzPowiadomienieSprzedazy(const std::string& komunikat) 
+{
+    (void)komunikat;
 }

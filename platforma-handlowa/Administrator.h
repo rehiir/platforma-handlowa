@@ -1,18 +1,24 @@
 #pragma once
+
 #include "Uzytkownik.h"
+#include <string>
 
-
-class Administrator : protected Uzytkownik
-{
+class Administrator : public Uzytkownik {
 private:
-	std::string idPracownika;
-	int poziomUprawnien = 1;
-	int liczbaZweryfikowanychOgloszen = 0;
-	std::string powod;
+    std::string nazwaWyswietlana;
+    std::string idPracownika;
+    int poziomUprawnien;
+    int liczbaZweryfikowanychOgloszen;
+
 public:
-	std::string nazwaWyswietlana;
-	void otworzPanelWeryfikacji();
-	bool zablokujKonto(int kontoId, string powod);
-	int pobierzStatystykiModeracji();
-	Uzytkownik* Administrator;
+    Administrator();
+    Administrator(int id, const std::string& imie, const std::string& nazwisko,
+        const std::string& nazwaUzytkownika, const std::string& email,
+        const std::string& numerTelefonu, const std::string& nazwaWyswietlana,
+        const std::string& idPracownika, int poziomUprawnien,
+        int liczbaZweryfikowanychOgloszen);
+
+    void otworzPanelWeryfikacji();
+    bool zablokujKonto(int kontoId, const std::string& powod);
+    int pobierzStatystykiModeracji();
 };

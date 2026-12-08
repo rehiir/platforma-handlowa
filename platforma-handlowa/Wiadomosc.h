@@ -1,21 +1,31 @@
 #pragma once
+
+#include <string>
+#include <vector>
 #include <ctime>
 
-class Wiadomosc
+class Wiadomosc 
 {
 private:
-	int id;
-	int nadawcaId;
-	int odbiorcaId;
-	int ofertaId;
-	std::string temat;
-	std::string tresc;
-	time dataWyslania;
-	bool czyOdczytana = false;
+    int id;
+    int nadawcaId;
+    int odbiorcaId;
+    int ofertaId;
+    std::string temat;
+    std::string tresc;
+    std::time_t dataWyslania;
+    bool czyOdczytana;
+
 public:
-	bool wyslijPytanieDoSprzedawcy(int kupujacyId, int ofertaId, string tresc);
-	bool odpowiedzKupujacemu(int sprzedawcaId, int wiadomoscId, string odpowiedz);
-	void wyslijPowiadomienieSystemowe(int odbiorcaId, string komunikat);
-	std::string pobierzHistorieRozmowy(int ofertaId);
-	void oznaczJakoOdczytana();
+    Wiadomosc();
+    Wiadomosc(int id, int nadawcaId, int odbiorcaId, int ofertaId,
+        const std::string& temat, const std::string& tresc,
+        std::time_t dataWyslania, bool czyOdczytana);
+
+    bool wyslijPytanieDoSprzedawcy(int kupujacyId, int ofertaId, const std::string& tresc);
+    bool odpowiedzKupujacemu(int sprzedawcaId, int wiadomoscId, const std::string& odpowiedz);
+    void wyslijPowiadomienieSystemowe(int odbiorcaId, const std::string& komunikat);
+    std::vector<Wiadomosc> pobierzHistorieRozmowy(int ofertaId);
+    void oznaczJakoOdczytana();
+};
 };
