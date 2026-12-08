@@ -1,39 +1,46 @@
 #include "Konto.h"
-#include <iostream>
 
-using namespace std;
-
-void Konto::wyswietlFormularzRejestracji()
+Konto::Konto()
+    : id(0), login(""), hasloHash(""), prywatnosc(true),
+    czyAktywne(false), dataUtworzenia(std::time(nullptr)) 
 {
-
 }
 
-bool Konto::walidujDane(string email, string haslo)
+Konto::Konto(int id, const std::string& login, const std::string& hasloHash,
+    bool prywatnosc, bool czyAktywne, std::time_t dataUtworzenia)
+    : id(id), login(login), hasloHash(hasloHash), prywatnosc(prywatnosc),
+    czyAktywne(czyAktywne), dataUtworzenia(dataUtworzenia) 
 {
-
 }
 
-bool Konto::zapiszKontoWBazie()
-{
+void Konto::wyswietlFormularzRejestracji() {}
 
+bool Konto::walidujDane(const std::string& email, const std::string& haslo) 
+{
+    return !email.empty() && !haslo.empty();
 }
 
-void Konto::wyslijEmailAktywacyjny(string email)
+bool Konto::zapiszKontoWBazie() 
 {
-
+    return false;
 }
 
-bool Konto::aktywujKonto(string token)
+void Konto::wyslijEmailAktywacyjny(const std::string& email) 
 {
-
+    (void)email;
 }
 
-bool Konto::zaloguj(string login, string haslo)
+bool Konto::aktywujKonto(const std::string& token) 
 {
-
+    (void)token;
+    return false;
 }
 
-void Konto::wyloguj()
+bool Konto::zaloguj(const std::string& login, const std::string& haslo) 
 {
+    return this->login == login && !haslo.empty();
+}
 
+void Konto::wyloguj() 
+{
 }
