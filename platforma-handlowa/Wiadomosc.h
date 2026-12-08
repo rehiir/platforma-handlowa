@@ -28,4 +28,3 @@ public:
     std::vector<Wiadomosc> pobierzHistorieRozmowy(int ofertaId);
     void oznaczJakoOdczytana();
 };
-};
