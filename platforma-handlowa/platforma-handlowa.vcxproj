@@ -139,21 +139,34 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="Administrator.h" />
     <ClInclude Include="Aukcja.h" />
+    <ClInclude Include="Konto.h" />
     <ClInclude Include="Koszyk.h" />
+    <ClInclude Include="Kupujacy.h" />
     <ClInclude Include="Oferta.h" />
     <ClInclude Include="Produkt.h" />
+    <ClInclude Include="Sprzedawca.h" />
     <ClInclude Include="SprzedazBezposrednia.h" />
     <ClInclude Include="Transakcja.h" />
+    <ClInclude Include="Uzytkownik.h" />
+    <ClInclude Include="Wiadomosc.h" />
     <ClInclude Include="Zamowienie.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="Administrator.cpp" />
     <ClCompile Include="Aukcja.cpp" />
+    <ClCompile Include="Konto.cpp" />
     <ClCompile Include="Koszyk.cpp" />
+    <ClCompile Include="Kupujacy.cpp" />
+    <ClCompile Include="main.cpp" />
     <ClCompile Include="Oferta.cpp" />
     <ClCompile Include="Produkt.cpp" />
+    <ClCompile Include="Sprzedawca.cpp" />
     <ClCompile Include="SprzedazBezposrednia.cpp" />
     <ClCompile Include="Transakcja.cpp" />
+    <ClCompile Include="Uzytkownik.cpp" />
+    <ClCompile Include="Wiadomosc.cpp" />
     <ClCompile Include="Zamowienie.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

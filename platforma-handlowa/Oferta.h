@@ -8,6 +8,7 @@ using Date = std::string;
 
 class Produkt;
 class Wiadomosc;
+class Sprzedawca;
 
 class Oferta {
 protected:
@@ -18,11 +19,25 @@ protected:
     std::string statusOferty = "Szkic";
     std::string formatSprzedazy;
 
-    Produkt* produkt;
+    Produkt* produkt = nullptr;
+    Sprzedawca* sprzedawca = nullptr;
     std::vector<Wiadomosc*> wiadomosci;
 
+    // Symulacja repozytorium ofert w pamieci programu
+    static std::vector<Oferta*> wszystkieOferty;
+
 public:
-    virtual ~Oferta() = default;
+    Oferta(int id, std::string tytul, std::string opis, Date dataWystawienia,
+        std::string formatSprzedazy, Produkt* produkt, Sprzedawca* sprzedawca);
+    virtual ~Oferta();
+
+    int getId() const;
+    std::string getTytul() const;
+    std::string getStatusOferty() const;
+    Sprzedawca* getSprzedawca() const;
+
+    static Oferta* znajdzOfertePoId(int ofertaId);
+    static void wyczyscWszystkieOferty();
 
     std::vector<Oferta*> pobierzDostepneOferty();
     std::vector<Oferta*> filtrujOferty(std::string kryteria);
